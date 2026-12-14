@@ -1,3 +1,7 @@
+## Release v0.3.2 - Trusted publishing
+
+- Releases to npm now use npm trusted publishing (OIDC) instead of a stored npm token, and only publish from the `main` branch.
+
 ## Release v0.3.0 - Vite Env, Github Workflows & Updates
 
 - Fixed issue with `mergeDeep` function when importing `.json` files using `pnpm`
